@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:05:27.326Z",
+  "generatedAt": "2026-12-07T18:12:19.440Z",
   "currentMonth": "2026-12",
   "months": [
     {
@@ -181,7 +181,7 @@
       "topViolations": [],
       "healedByRule": {},
       "gateBlockedByRule": {},
-      "avgCycleTimeHours": 481.8,
+      "avgCycleTimeHours": 241,
       "branchesMerged": 0,
       "violationsCaught": 0,
       "healedRate": null,
@@ -189,19 +189,6 @@
     }
   ],
   "daily": [
-    {
-      "day": "2026-11-07",
-      "label": "07/11",
-      "prePrTotal": 0,
-      "prePrPass": 0,
-      "prePrFail": 0,
-      "prePrPassRate": null,
-      "ruleFails": 0,
-      "healed": 0,
-      "sessions": 0,
-      "merges": 0,
-      "friction": null
-    },
     {
       "day": "2026-11-08",
       "label": "08/11",
@@ -578,9 +565,32 @@
       "sessions": 0,
       "merges": 0,
       "friction": null
+    },
+    {
+      "day": "2026-12-07",
+      "label": "07/12",
+      "prePrTotal": 0,
+      "prePrPass": 0,
+      "prePrFail": 0,
+      "prePrPassRate": null,
+      "ruleFails": 0,
+      "healed": 0,
+      "sessions": 0,
+      "merges": 0,
+      "friction": null
     }
   ],
   "prs": [
+    {
+      "number": 828,
+      "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
+      "type": "other",
+      "date": "2026-12-06",
+      "tokens": 365,
+      "benefit": "Mudança validada pelo fluxo de qualidade",
+      "impact": "Risco controlado antes da produção",
+      "cycleHours": 0.1
+    },
     {
       "number": 826,
       "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
@@ -666,16 +676,6 @@
       "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
       "type": "other",
       "date": "2026-11-07",
-      "tokens": 368,
-      "benefit": "Mudança validada pelo fluxo de qualidade",
-      "impact": "Risco controlado antes da produção",
-      "cycleHours": 0.1
-    },
-    {
-      "number": 816,
-      "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
-      "type": "other",
-      "date": "2026-11-06",
       "tokens": 368,
       "benefit": "Mudança validada pelo fluxo de qualidade",
       "impact": "Risco controlado antes da produção",
