@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:52:51.989Z",
+  "generatedAt": "2026-12-16T16:40:28.524Z",
   "dataDate": "2026-12-16",
   "kpiStats": [
     {
@@ -64,6 +64,16 @@
   },
   "lastPrs": [
     {
+      "number": 841,
+      "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
+      "type": "other",
+      "date": "2026-12-16",
+      "tokens": 366,
+      "benefit": "Mudança validada pelo fluxo de qualidade",
+      "impact": "Risco controlado antes da produção",
+      "cycleHours": 0.1
+    },
+    {
       "number": 838,
       "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
       "type": "other",
@@ -102,16 +112,6 @@
       "benefit": "Mudança validada pelo fluxo de qualidade",
       "impact": "Risco controlado antes da produção",
       "cycleHours": 77.3
-    },
-    {
-      "number": 830,
-      "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
-      "type": "other",
-      "date": "2026-12-07",
-      "tokens": 365,
-      "benefit": "Mudança validada pelo fluxo de qualidade",
-      "impact": "Risco controlado antes da produção",
-      "cycleHours": 0.1
     }
   ],
   "overview": {
