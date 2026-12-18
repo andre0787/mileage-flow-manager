@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T12:20:15.447Z",
+  "generatedAt": "2026-12-18T11:58:58.475Z",
   "currentMonth": "2026-12",
   "months": [
     {
@@ -158,7 +158,7 @@
       "topViolations": [],
       "healedByRule": {},
       "gateBlockedByRule": {},
-      "avgCycleTimeHours": 0.1,
+      "avgCycleTimeHours": null,
       "branchesMerged": 0,
       "violationsCaught": 0,
       "healedRate": null,
@@ -181,7 +181,7 @@
       "topViolations": [],
       "healedByRule": {},
       "gateBlockedByRule": {},
-      "avgCycleTimeHours": 62.2,
+      "avgCycleTimeHours": 56,
       "branchesMerged": 0,
       "violationsCaught": 0,
       "healedRate": null,
@@ -189,19 +189,6 @@
     }
   ],
   "daily": [
-    {
-      "day": "2026-11-18",
-      "label": "18/11",
-      "prePrTotal": 0,
-      "prePrPass": 0,
-      "prePrFail": 0,
-      "prePrPassRate": null,
-      "ruleFails": 0,
-      "healed": 0,
-      "sessions": 0,
-      "merges": 0,
-      "friction": null
-    },
     {
       "day": "2026-11-19",
       "label": "19/11",
@@ -578,9 +565,32 @@
       "sessions": 0,
       "merges": 0,
       "friction": null
+    },
+    {
+      "day": "2026-12-18",
+      "label": "18/12",
+      "prePrTotal": 0,
+      "prePrPass": 0,
+      "prePrFail": 0,
+      "prePrPassRate": null,
+      "ruleFails": 0,
+      "healed": 0,
+      "sessions": 0,
+      "merges": 0,
+      "friction": null
     }
   ],
   "prs": [
+    {
+      "number": 845,
+      "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
+      "type": "other",
+      "date": "2026-12-17",
+      "tokens": 366,
+      "benefit": "Mudança validada pelo fluxo de qualidade",
+      "impact": "Risco controlado antes da produção",
+      "cycleHours": 0.1
+    },
     {
       "number": 843,
       "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
@@ -670,16 +680,6 @@
       "benefit": "Mudança validada pelo fluxo de qualidade",
       "impact": "Risco controlado antes da produção",
       "cycleHours": 481.8
-    },
-    {
-      "number": 825,
-      "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
-      "type": "other",
-      "date": "2026-11-14",
-      "tokens": 363,
-      "benefit": "Mudança validada pelo fluxo de qualidade",
-      "impact": "Risco controlado antes da produção",
-      "cycleHours": 0.1
     }
   ],
   "repo": {
@@ -695,7 +695,7 @@
   },
   "summary": {
     "merges": 0,
-    "prs": 9,
+    "prs": 10,
     "sessions": 0,
     "violations": 0,
     "healed": 0,
