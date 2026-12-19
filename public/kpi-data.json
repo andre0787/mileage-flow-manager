@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T11:58:58.475Z",
+  "generatedAt": "2026-12-19T11:25:49.887Z",
   "currentMonth": "2026-12",
   "months": [
     {
@@ -181,7 +181,7 @@
       "topViolations": [],
       "healedByRule": {},
       "gateBlockedByRule": {},
-      "avgCycleTimeHours": 56,
+      "avgCycleTimeHours": 7.8,
       "branchesMerged": 0,
       "violationsCaught": 0,
       "healedRate": null,
@@ -189,19 +189,6 @@
     }
   ],
   "daily": [
-    {
-      "day": "2026-11-19",
-      "label": "19/11",
-      "prePrTotal": 0,
-      "prePrPass": 0,
-      "prePrFail": 0,
-      "prePrPassRate": null,
-      "ruleFails": 0,
-      "healed": 0,
-      "sessions": 0,
-      "merges": 0,
-      "friction": null
-    },
     {
       "day": "2026-11-20",
       "label": "20/11",
@@ -578,9 +565,32 @@
       "sessions": 0,
       "merges": 0,
       "friction": null
+    },
+    {
+      "day": "2026-12-19",
+      "label": "19/12",
+      "prePrTotal": 0,
+      "prePrPass": 0,
+      "prePrFail": 0,
+      "prePrPassRate": null,
+      "ruleFails": 0,
+      "healed": 0,
+      "sessions": 0,
+      "merges": 0,
+      "friction": null
     }
   ],
   "prs": [
+    {
+      "number": 847,
+      "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
+      "type": "other",
+      "date": "2026-12-18",
+      "tokens": 368,
+      "benefit": "Mudança validada pelo fluxo de qualidade",
+      "impact": "Risco controlado antes da produção",
+      "cycleHours": 0.1
+    },
     {
       "number": 845,
       "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
@@ -670,16 +680,6 @@
       "benefit": "Mudança validada pelo fluxo de qualidade",
       "impact": "Risco controlado antes da produção",
       "cycleHours": 0.1
-    },
-    {
-      "number": 826,
-      "title": "📊 Atualização noturna QUALITY.md + dados (KPIs/Workflow)",
-      "type": "other",
-      "date": "2026-12-05",
-      "tokens": 692,
-      "benefit": "Mudança validada pelo fluxo de qualidade",
-      "impact": "Risco controlado antes da produção",
-      "cycleHours": 481.8
     }
   ],
   "repo": {
