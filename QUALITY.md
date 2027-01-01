@@ -1,7 +1,7 @@
 # 📊 QUALITY — MilesControl
 
-> Gerado em: 2026-12-31
-> Último commit: 133ed265-Merge pull request #869 from andre0787/chore/quality-nightly-update
+> Gerado em: 2027-01-01
+> Último commit: 1f93284c-Merge pull request #871 from andre0787/chore/quality-nightly-update
 
 ## Pipeline
 
@@ -39,7 +39,7 @@
 
 | Data | CI Status | Testes | Bundle | Docs |
 |------|-----------|--------|--------|------|
-| 2026-12-31 | ✅ | 1562 | 1925kB | 0 issues |
+| 2027-01-01 | ✅ | 1562 | 1925kB | 0 issues |
 
 ---
 
